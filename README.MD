@@ -4,22 +4,22 @@
 [
   {
     "id": 1,
-    "name": "BBQ Chicken",
+    "name": "Classic Italian",
     "isGlutenFree": false
   },
   {
     "id": 2,
-    "name": "Pepperoni",
+    "name": "Veggie",
     "isGlutenFree": true
   },
   {
     "id": 3,
-    "name": "Spring Pizza",
+    "name": "Chicken BBQ",
     "isGlutenFree": false
   },
   {
     "id": 4,
-    "name": "Veggie",
+    "name": "Pepperoni",
     "isGlutenFree": true
   }
 ]

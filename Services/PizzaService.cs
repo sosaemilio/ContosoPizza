@@ -10,10 +10,10 @@ public static class PizzaService
     {
         Pizzas = new List<Pizza>
         {
-            new Pizza { Id = 1, Name = "BBQ Chicken", IsGlutenFree = false },
-            new Pizza { Id = 2, Name = "Pepperoni", IsGlutenFree = true },
-            new Pizza { Id = 3, Name = "Spring Pizza", IsGlutenFree = false },
-            new Pizza { Id = 4, Name = "Veggie", IsGlutenFree = true }
+            new Pizza { Id = 1, Name = "Classic Italian", IsGlutenFree = false },
+            new Pizza { Id = 2, Name = "Veggie", IsGlutenFree = true },
+            new Pizza { Id = 3, Name = "Chicken BBQ", IsGlutenFree = false },
+            new Pizza { Id = 4, Name = "Pepperoni", IsGlutenFree = true }
         };
     }
 
